@@ -1,0 +1,39 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Deep Obsidian Background -->
+    <path android:fillColor="#0B0F19" android:pathData="M0,0h108v108h-108z"/>
+
+    <!-- Ambient Outer Shield Glow (Subtle Dark Violet) -->
+    <path android:fillColor="#1A102F" android:pathData="M54,14 L89,32 L89,76 L54,94 L19,76 L32,32 Z"/>
+
+    <!-- Main Vault Outer Hexagon (Cyan) -->
+    <path android:fillColor="#00F0FF" android:pathData="M54,18 L84,35 L84,73 L54,90 L24,73 L24,35 Z"/>
+
+    <!-- Inner Dark Vault Cavity -->
+    <path android:fillColor="#070913" android:pathData="M54,23 L80,38 L80,70 L54,85 L28,70 L28,38 Z"/>
+
+    <!-- Vault Door Ring / Depth Layer (Deep Indigo) -->
+    <path android:fillColor="#1E1B4B" android:pathData="M54,28 L75,40 L75,68 L54,80 L33,68 L33,40 Z"/>
+
+    <!-- Folded Note / Document Layer Inside Vault (Emerald Green for security/notes) -->
+    <path android:fillColor="#10B981" android:pathData="M42,40 L66,40 L66,68 L42,68 Z"/>
+
+    <!-- Note Folded Corner Cutout -->
+    <path android:fillColor="#1E1B4B" android:pathData="M58,40 L66,48 L66,40 Z"/>
+
+    <!-- Note Content Lines (Representing Text/Notes) -->
+    <path android:fillColor="#A7F3D0" android:pathData="M47,48 L57,48 L57,51 L47,51 Z"/>
+    <path android:fillColor="#A7F3D0" android:pathData="M47,55 L61,55 L61,58 L47,58 Z"/>
+    <path android:fillColor="#A7F3D0" android:pathData="M47,62 L53,62 L53,65 L47,65 Z"/>
+
+    <!-- Secure Vault Dial / Centerpiece (Vibrant Gold) -->
+    <path android:fillColor="#FBBF24" android:pathData="M54,49 A5,5 0 1,1 53.9,49 Z"/>
+
+    <!-- Vault Dial Pointer / Lock Mechanism -->
+    <path android:fillColor="#F59E0B" android:pathData="M53,42 L55,42 L56,48 L52,48 Z"/>
+
+    <!-- Top Security Accent Notch -->
+    <path android:fillColor="#FFFFFF" android:pathData="M52,14 L56,14 L56,18 L52,18 Z"/>
+    
+    <!-- Bottom Security Accent Notch -->
+    <path android:fillColor="#00F0FF" android:pathData="M52,90 L56,90 L56,94 L52,94 Z"/>
+</vector>
